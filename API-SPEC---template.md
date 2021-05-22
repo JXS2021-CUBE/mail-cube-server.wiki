@@ -1,4 +1,5 @@
-# API SPEC
+# API SPEC 
+## template API 
 
 > mail-cube-server API documentation
 
