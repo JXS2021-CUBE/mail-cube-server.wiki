@@ -92,3 +92,11 @@ GET /templates/1
     "content": "new content"
 }
 ```
+#### fail
+- `400 Bad Request` : 필수 항목 누락
+```
+{
+    "status": 400,
+    "message": "필수항목을 입력해주세요. "
+}
+```
