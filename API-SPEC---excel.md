@@ -51,7 +51,26 @@ GET /excels
 - `200 OK`
 
 ```
-수정 필요 
+[
+    {
+        "id": 1,
+        "blob_url": "https://amymeme.blob.core.windows.net/mail-cube/template1.xlsx",
+        "name": "template1.xlsx",
+        "datetime": "2021-05-22T17:31:44.000+00:00"
+    },
+    {
+        "id": 2,
+        "blob_url": "https://amymeme.blob.core.windows.net/mail-cube/template2.xlsx",
+        "name": "template2.xlsx",
+        "datetime": "2021-05-22T17:32:44.000+00:00"
+    },
+    {
+        "id": 3,
+        "blob_url": "https://amymeme.blob.core.windows.net/mail-cube/template3.xlsx",
+        "name": "template3.xlsx",
+        "datetime": "2021-05-22T17:34:40.000+00:00"
+    }
+]
 ```
 
 
