@@ -83,7 +83,20 @@ GET /excels/1
 - `200 OK`
 
 ```
-수정필요 
+[
+    {
+        "name": "홍길동",
+        "email": "abc123@gmail.com"
+    },
+    {
+        "name": "김정션",
+        "email": "rka12@gmail.com"
+    },
+    {
+        "name": "김진영",
+        "email": "abc12@gmail.com"
+    },
+]
 ```
 
 #### fail
